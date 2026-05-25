@@ -1,0 +1,1 @@
+We need a Python automation developer to build a script that fetches data from an API, filters results, and saves a daily report.
